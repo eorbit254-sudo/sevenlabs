@@ -1,0 +1,4 @@
+GUI r
+STRING notepad
+ENTER
+STRING HEllo 
