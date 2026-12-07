@@ -1,0 +1,3 @@
+GUI r
+STRING cmd
+ENTER
