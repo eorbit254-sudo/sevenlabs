@@ -1,7 +1,7 @@
 DELAY 1000
 GUI r
 DELAY 1000
-STRING pico_go.exe
+STRING pico_go.exe eorbit254-sudo/greet.git
 DELAY 1000
 ENTER
 DELAY 2000
